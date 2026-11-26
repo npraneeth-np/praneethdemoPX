@@ -6,8 +6,7 @@ const px = (...args) => {
     window.aptrinsic(...args);
   }
 };
-
-export function identifyUser({ email, firstName, lastName, plan }) {
+export function identifyUser({ email, firstName, lastName, plan, signUpDate }) {
   px(
     "identify",
     {
@@ -17,6 +16,7 @@ export function identifyUser({ email, firstName, lastName, plan }) {
       lastName,
       signUpDate: Date.now(),
       plan,
+      signUpDate,
     },
     { id: "tidewater-demo-account", name: "Tidewater Demo Customer" }
   );

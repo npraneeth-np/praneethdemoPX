@@ -27,6 +27,7 @@ export function AuthProvider({ children }) {
       lastName: "Demo",
       phone: "",
       plan: "Standard",
+      signUpDate: Date.now(),
       notifications: { alerts: true, statements: true, offers: false },
     };
     localStorage.setItem(KEY, JSON.stringify(profile));
