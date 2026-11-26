@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tidewater Bank (PX demo)</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2310263B'/><path d='M5 20c4-5 7 5 11 0s7 5 11 0' stroke='%2358B7D0' stroke-width='3' fill='none' stroke-linecap='round'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Gainsight PX tag. API key is injected at build time from VITE_PX_API_KEY -->
+    <script>
+      (function (n, t, a, e, co) {
+        var i = "aptrinsic";
+        n[i] = n[i] || function () { (n[i].q = n[i].q || []).push(arguments); };
+        n[i].p = e; n[i].c = co;
+        var r = t.createElement("script");
+        r.async = true; r.src = a + "?a=" + e;
+        var c = t.getElementsByTagName("script")[0];
+        c.parentNode.insertBefore(r, c);
+      })(window, document, "https://web-sdk.aptrinsic.com/api/aptrinsic.js", "%VITE_PX_API_KEY%");
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
